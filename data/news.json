@@ -1,6 +1,15 @@
 {
   "news": [
     {
+      "id": "news032",
+      "date": "2026-12-03",
+      "title": "AAAI 2027 Paper Accepted",
+      "content": "The paper \"<strong>The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian</strong>\" by Jinwoo Lee, Suin Lee, and Hyunjung Shim was accepted to <strong>AAAI 2027</strong>.",
+      "category": "publication",
+      "featured": true,
+      "venue": "AAAI 2027"
+    },
+    {
       "id": "news031",
       "date": "2026-10-12",
       "title": "Junsung Park has been selected as a Top Reviewer for the NeurIPS 2026 Main Track.",

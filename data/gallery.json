@@ -6,6 +6,16 @@
   },
   "gallery_items": [
     {
+      "title": "연말 회식 & 홈커밍",
+      "description": "2026년 연말 회식 & 홈커밍",
+      "category": "lab-life",
+      "date": "2026-12",
+      "image": "LabLife_YearEnd_Homecoming_2026.jpg",
+      "alt_text": "Year-End Dinner & Homecoming 2026",
+      "featured": false,
+      "tags": ["lab-life", "year-end", "homecoming", "alumni"]
+    },
+    {
       "title": "CVPR 2026",
       "description": "CVPR 2026 학회 발표 (안나민, 강인하, 윤소연)",
       "category": "conferences",

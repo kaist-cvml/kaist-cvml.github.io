@@ -96,14 +96,17 @@
       "code_url": "https://github.com/kaist-cvml/dr-mv3d"
       },
     {
-      "title": "CoT-PL: Chain-of-Thought Pseudo-Labeling for Open-Vocabulary Object Detection",
+      "title": "MSPL: Multi-Step Pseudo-Labeling for Open-Vocabulary Object Detection",
       "authors": ["Hojun Choi", "Youngsun Lim", "Jaeyo Shin", "Hyunjung Shim"],
       "venue": "ECCV",
       "year": 2026,
       "type": "conference",
       "status": "accepted",
-      "category": "object detection"
-      },
+      "keywords": ["Open Vocabulary", "Object Detection", "Pseudo-Labeling"],
+      "category": "object detection",
+      "pdf_url": "https://arxiv.org/abs/2510.14792v4",
+      "code_url": "https://github.com/hchoi256/mspl"
+    },
     {
       "title": "Open-Vocabulary BEV Segmentation with 3D-Aware Geometric Constraints",
       "authors": ["Hojun Choi", "Seulbin Hwang", "Dae Jung Kim", "Kisung Kim", "Hyunjung Shim", "Jinhan Lee"],
@@ -112,7 +115,9 @@
       "type": "conference",
       "status": "accepted",
       "category": "segmentation",
-      "pdf_url": "https://arxiv.org/pdf/2606.24353"
+      "keywords": ["Autonomous Driving", "BEV Perception", "Open Vocabulary", "3D"],
+      "pdf_url": "https://arxiv.org/pdf/2606.24353",
+      "project_url": "https://hchoi256.github.io/projects/ovbevseg/"
     },
     {
       "title": "Mitigating Perceptual Judgment Bias in Multimodal LLM-as-a-Judge via Perceptual Perturbation and Reward Modeling",

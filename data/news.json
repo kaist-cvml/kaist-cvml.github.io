@@ -1,14 +1,6 @@
 {
   "news": [
-    {
-      "id": "news033",
-      "date": "2026-12-19",
-      "title": "ECCV 2026 Resources for MSPL and Open-Vocabulary BEV Segmentation",
-      "content": "Explore resources for two <strong>ECCV 2026</strong> papers.<br><strong>MSPL: Multi-Step Pseudo-Labeling for Open-Vocabulary Object Detection</strong> [<a href=\"https://arxiv.org/abs/2510.14792v4\">Paper</a>] [<a href=\"https://github.com/hchoi256/mspl\">Code</a>]<br><strong>Open-Vocabulary BEV Segmentation with 3D-Aware Geometric Constraints</strong> [<a href=\"https://hchoi256.github.io/projects/ovbevseg/\">Project Page</a>]",
-      "category": "publication",
-      "featured": true,
-      "venue": "ECCV 2026"
-    },
+   
     {
       "id": "news032",
       "date": "2026-12-03",

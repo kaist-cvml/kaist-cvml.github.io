@@ -15,13 +15,16 @@
 
   "publications": [
     {
-      "id": "news033",
-      "date": "2026-12-20",
-      "title": "Latent World Action Model Accepted to ICLR 2027",
-      "content": "The paper \"<strong>Latent World Action Model for GUI Agents</strong>\" was accepted to <strong>ICLR 2027</strong>.",
-      "category": "publication",
-      "featured": true,
-      "venue": "ICLR 2027"
+      "title": "Latent World Action Model for GUI Agents",
+      "authors": ["Seungjun Yu*", "Hojun Choi*", "Seojeong Park", "Jaeyo Shin", "Hyunjung Shim†"],
+      "venue": "ICLR",
+      "year": 2027,
+      "type": "conference",
+      "status": "accepted",
+      "keywords": ["GUI Agent", "World Action Model", "Latent Representation"],
+      "category": "multimodal",
+      "pdf_url": "https://arxiv.org/abs/2610.14228",
+      "code_url": "https://github.com/sjyu001/latent2world"
     },
     {
       "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",

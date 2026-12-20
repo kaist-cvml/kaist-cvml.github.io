@@ -115,7 +115,7 @@
       "type": "conference",
       "status": "accepted",
       "category": "segmentation",
-      "keywords": ["Autonomous Driving", "BEV Perception", "Open Vocabulary", "3D"],
+      "keywords": ["Autonomous Driving", "BEV Perception", "Open Vocabulary", "3D Gaussian Splatting"],
       "pdf_url": "https://arxiv.org/pdf/2606.24353",
       "project_url": "https://hchoi256.github.io/projects/ovbevseg/"
     },

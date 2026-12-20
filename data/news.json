@@ -1,6 +1,14 @@
 {
   "news": [
-   
+    {
+      "id": "news033",
+      "date": "2026-12-20",
+      "title": "Latent World Action Model Accepted to ICLR 2027",
+      "content": "The paper \"<strong>Latent World Action Model for GUI Agents</strong>\" was accepted to <strong>ICLR 2027</strong>.",
+      "category": "publication",
+      "featured": true,
+      "venue": "ICLR 2027"
+    },
     {
       "id": "news032",
       "date": "2026-12-03",

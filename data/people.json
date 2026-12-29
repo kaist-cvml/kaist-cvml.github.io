@@ -171,6 +171,27 @@
       "image": "yoonhyungpark.jpg",
       "researchInterests": ["Multimodal Models", "Tactile Sensing", "Embodied AI"],
       "website": "https://hello820820.github.io/"
+    },
+    {
+      "name": "Junseo Hwang",
+      "email": "lmk73070798@gmail.com",
+      "category": "intern",
+      "image": "JunSeoHwang.jpg",
+      "researchInterests": ["Computer Vision", "Robust Vision"]
+    },
+    {
+      "name": "Seoyeon Choi",
+      "email": "torilove@hufs.ac.kr",
+      "category": "intern",
+      "image": "SeoyeonChoi.jpg",
+      "researchInterests": ["Multimodal", "Spatial Intelligence", "World Models"]
+    },
+    {
+      "name": "Jieun Kim",
+      "email": "jieunkim915@hanyang.ac.kr",
+      "category": "intern",
+      "image": "JieunKim.jpg",
+      "researchInterests": ["Vision-Language Models"]
     }
   ],
   "alumni": [

@@ -28,13 +28,16 @@
     },
     {
       "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
-      "authors": ["Jinwoo Lee", "Suin Lee", "Hyunjung Shim"],
+      "authors": ["Jinwoo Lee*", "Suin Lee*", "Hyunjung Shim"],
       "venue": "AAAI",
       "year": 2027,
       "type": "conference",
       "status": "accepted",
       "keywords": ["3D Instance Segmentation", "Object-Level Scene Editing", "3D Gaussian Splatting"],
-      "category": "3D"
+      "category": "3D",
+      "pdf_url": "https://arxiv.org/abs/2612.33904",
+      "code_url": "https://github.com/SaintExup3ry/GAIN-GS",
+      "project_url": "https://adios42.github.io/The_Geometry_of_Identity_AAAI27-/"
     },
     {
       "title": "Keep It CALM: Analyzing the Limits of Global Unsafety in Text-to-Image Generation",
